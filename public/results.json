@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30 04:30 UTC",
+  "generated_at": "2026-12-07 04:25 UTC",
   "root_domain": "trlibrary.com",
   "summary": {
-    "pages_crawled": 1276,
-    "links_checked": 4142,
-    "broken_links": 83,
-    "warning_links": 40,
-    "blocked_links": 171,
-    "blocked_sites": 49,
+    "pages_crawled": 1285,
+    "links_checked": 4181,
+    "broken_links": 41,
+    "warning_links": 42,
+    "blocked_links": 182,
+    "blocked_sites": 51,
     "spelling_likely_typos": 216,
-    "spelling_unknown_words": 275
+    "spelling_unknown_words": 278
   },
   "broken_links": [
     {
@@ -20,10 +20,6 @@
       "final_url": null,
       "blocked": null,
       "sources": [
-        {
-          "page": "https://www.trlibrary.com/podcast/good-citizen",
-          "text": "Edward O\u2019Keefe"
-        },
         {
           "page": "https://www.trlibrary.com/podcast/good-citizen/call-adventure-charlie-melcher-ed-okeefe-and-brand-new-theodore-roosevelt",
           "text": "Edward O\u2019Keefe"
@@ -55,314 +51,6 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "A Theodore Roosevelt library is opening. Visitors must pack a bag for North Dakota"
-        }
-      ]
-    },
-    {
-      "url": "https://discovermedora.com/experience-medora/west-river-wagon-rides/",
-      "status": null,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='discovermedora.com', port=443): Max retries exceeded with url: /experience-medora/west-river-wagon-rides/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='discovermedora.com', port=443) at 0x7bc194127d10>, 'Connection to discovermedora.com timed out. (connect timeout=20.0)'))",
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/visit/activities",
-          "text": "Learn about wagon rides"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/11746",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Through the Brazilian Wilderness"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/11943",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Winning of the West, Volume 3"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/11944",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Winning of the West, Volume 4"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/13000",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Rough Riders"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/13930",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "African and European Addresses"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/1864",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Hero Tales from American History"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/3335",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "An Autobiography"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/34135",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "A Book-Lover\u2019s Holidays in the Open"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/37122",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Hunting in Many Lands: The Book of the Boone and Crockett Club"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/37656",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Thomas Hart Benton"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/39915",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Gouverneur Morris"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/53651",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "America and the World War"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/58821",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Strenuous Life"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/61935",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Outdoor Pastimes of an American Hunter"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/63051",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Oliver Cromwell"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/64224",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "American Problems"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/6467",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Letters to His Children"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/67632",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "Good Hunting: In Pursuit of Big Game in the West"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/71581",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "American Ideals and Other Essays"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/9104",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Naval War of 1812"
-        }
-      ]
-    },
-    {
-      "url": "https://gutenberg.org/ebooks/search/?query=The+Winning+of+the+West+roosevelt&submit_search=Go%21",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/books-by-roosevelt",
-          "text": "The Winning of the West, Volumes 1 and 2"
         }
       ]
     },
@@ -423,20 +111,6 @@
       ]
     },
     {
-      "url": "https://www.detroitnews.com/story/opinion/2024/01/17/zito-t-r-s-presidential-library-comes-to-life-in-north-dakota/72251603007/",
-      "status": 402,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "T.R.'s Presidential Library comes to life in North Dakota (Salena Zito)"
-        }
-      ]
-    },
-    {
       "url": "https://www.fargomoorhead.org/teddy-roosevelt-trail/",
       "status": 404,
       "error": null,
@@ -451,217 +125,7 @@
       ]
     },
     {
-      "url": "https://www.gutenberg.org/cache/epub/17748/pg17748-images.html",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/tr-save-the-bison",
-          "text": "census"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/11746",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/christmas",
-          "text": "Through the Brazilian Wilderness"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/new-years-day",
-          "text": "Through the Brazilian Wilderness"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/thanksgiving",
-          "text": "Through the Brazilian Wilderness"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/valentines-day",
-          "text": "Through the Brazilian Wilderness"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/13000",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/fourth-of-july",
-          "text": "The Rough Riders"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/memorial-day",
-          "text": "The Rough Riders"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/veterans-day",
-          "text": "The Rough Riders"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/2386",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/alice-longworth/in-her-words",
-          "text": "Theodore Roosevelt: An Intimate Biography, William Roscoe Thayer (1919), Project Gutenberg"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/24317",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/fourth-of-july",
-          "text": "Roosevelt in the Bad Lands"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/people/medora-de-mores",
-          "text": "Roosevelt in the Bad Lands"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/3335",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/birthday",
-          "text": "An Autobiography"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/christmas",
-          "text": "An Autobiography"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/fourth-of-july",
-          "text": "An Autobiography"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/thanksgiving",
-          "text": "An Autobiography"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/51831",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/birthday",
-          "text": "My Brother, Theodore Roosevelt"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/christmas",
-          "text": "My Brother, Theodore Roosevelt"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/valentines-day",
-          "text": "My Brother Theodore Roosevelt"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/veterans-day",
-          "text": "My Brother Theodore Roosevelt"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/6467",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/christmas",
-          "text": "Theodore Roosevelt\u2019s Letters to His Children"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/thanksgiving",
-          "text": "Letters to His Children"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/veterans-day",
-          "text": "Letters to His Children"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/ebooks/74572",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/memorial-day",
-          "text": "Presidential Addresses and State Papers"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/files/21261/21261-h/21261-h.htm",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/tr-shot",
-          "text": "Henry F. Cochems,The Attempted Assassination of Ex-President Theodore Roosevelt"
-        }
-      ]
-    },
-    {
-      "url": "https://www.gutenberg.org/files/68152/68152-h/68152-h.htm",
-      "status": 503,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/fake-quotes",
-          "text": "speech"
-        }
-      ]
-    },
-    {
-      "url": "https://www.kvrr.com/2024/08/14/gov-burgum-marks-a-significant-milestone-for-theodore-roosevelt-presidential-library/",
+      "url": "https://www.kvrr.com/2026/06/21/america250-president-trump-to-visit-medora-for-theodore-roosevelt-presidential-library-dedication/",
       "status": 404,
       "error": null,
       "internal": false,
@@ -670,7 +134,21 @@
       "sources": [
         {
           "page": "https://www.trlibrary.com/press/clips",
-          "text": "Gov. Burgum marks a significant milestone for Theodore Roosevelt Presidential Library"
+          "text": "America250: President Trump to visit Medora for Theodore Roosevelt Presidential Library dedication"
+        }
+      ]
+    },
+    {
+      "url": "https://www.kvrr.com/2026/06/30/bill-makes-presidential-library-official-home-for-theodore-roosevelt-artifacts-authorizes-funding/",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Bill makes presidential library official home for Theodore Roosevelt artifacts; authorizes funding"
         }
       ]
     },
@@ -699,20 +177,6 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "Palm Beach civic leader to lead Theodore Roosevelt Library debut"
-        }
-      ]
-    },
-    {
-      "url": "https://www.pipestonestar.com/articles/history-with-a-side-of-inspiration/",
-      "status": null,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pipestonestar.com', port=443): Max retries exceeded with url: /articles/history-with-a-side-of-inspiration/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pipestonestar.com', port=443) at 0x7bc185905f70>, 'Connection to www.pipestonestar.com timed out. (connect timeout=20.0)'))",
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "History with a side of inspiration"
         }
       ]
     },
@@ -929,38 +393,6 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/diary",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/new-york-politics/double-tragedy",
-          "text": "diary entry"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/people/bill-sewall",
-          "text": "Roosevelt's Diaries"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/photograph",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/candido-rondon",
-          "text": "Photographs from the TR Collection"
-        }
-      ]
-    },
-    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/americas/panama",
       "status": 404,
       "error": null,
@@ -1035,7 +467,7 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/badlands",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/native-americans",
       "status": 404,
       "error": null,
       "internal": false,
@@ -1043,13 +475,13 @@
       "blocked": null,
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "The Badlands"
+          "page": "https://www.trlibrary.com/tr/complex-legacy/native-americans",
+          "text": "Roosevelt's Indian Policy"
         }
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/medora",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/nature-and-conservation",
       "status": 404,
       "error": null,
       "internal": false,
@@ -1057,8 +489,8 @@
       "blocked": null,
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "Medora, North Dakota"
+          "page": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
+          "text": "Roosevelt's Love of Nature"
         }
       ]
     },
@@ -1073,20 +505,6 @@
         {
           "page": "https://www.trlibrary.com/tr/presidency/food-and-drug",
           "text": "Dr. Harvey Wiley Encyclopedia Entry"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/personal-life/elkhorn-ranch",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "Elkhorn Ranch"
         }
       ]
     },
@@ -1133,20 +551,6 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/subject/progressive-party",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/william-howard-taft",
-          "text": "The Progressive Party and 1912 Election"
-        }
-      ]
-    },
-    {
       "url": "https://www.theodorerooseveltcenter.org/subject/white-house",
       "status": 404,
       "error": null,
@@ -1165,66 +569,6 @@
         {
           "page": "https://www.trlibrary.com/tr/presidency/white-house-family/white-house-gang",
           "text": "The Roosevelt White House"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/friends-and-associates/william-howard-taft",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/friends-and-associates/william-howard-taft",
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/william-howard-taft",
-          "text": "William Howard Taft Encyclopedia Entry"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/roosevelt-sons-world-war-i",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/roosevelt-sons-world-war-i",
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/quentin",
-          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/world-war-i",
-          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/south-american-journey",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/south-american-journey",
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/river-of-doubt",
-          "text": "South American Journey Encyclopedia Entry"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/timelines/roosevelt-badlands",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/marquis-de-mores",
-          "text": "Roosevelt in the Badlands Timeline"
         }
       ]
     },
@@ -1749,26 +1093,6 @@
       "blocked": null,
       "sources": [
         {
-          "page": "http://www.trlibrary.com",
-          "text": "Book Tickets"
-        },
-        {
-          "page": "https://www.trlibrary.com",
-          "text": "Book Tickets"
-        },
-        {
-          "page": "https://www.trlibrary.com/",
-          "text": "Book Tickets"
-        },
-        {
-          "page": "https://www.trlibrary.com/grand-opening",
-          "text": "Book Tickets"
-        },
-        {
-          "page": "https://www.trlibrary.com/grand-opening/talks",
-          "text": "Book Tickets"
-        },
-        {
           "page": "https://www.trlibrary.com/holidaytrees",
           "text": "Book Tickets"
         },
@@ -1825,7 +1149,7 @@
       ]
     },
     {
-      "url": "https://bismarcktribune.com/news/state-regional/government-politics/article_8b2fb83a-f716-4da1-b65e-fa2b8760e3ab.html",
+      "url": "https://bismarcktribune.com/news/state-regional/construction-begins-on-theodore-roosevelt-presidential-library-at-medora/article_9293d65a-1c15-11ee-abdf-fbeb3dd1f4f6.html",
       "status": 429,
       "error": null,
       "internal": false,
@@ -1834,7 +1158,49 @@
       "sources": [
         {
           "page": "https://www.trlibrary.com/press/clips",
-          "text": "Armstrong, officials lay out plans for Theodore Roosevelt Presidential Library opening"
+          "text": "Construction begins on Theodore Roosevelt Presidential Library at Medora"
+        }
+      ]
+    },
+    {
+      "url": "https://bismarcktribune.com/news/state-regional/theodore-roosevelt-presidential-library-edmund-morris-archives-dickinson-state/article_1e7a74d0-ba27-11ee-9de9-4be9e327d6ac.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Theodore Roosevelt Presidential Library unveils Edmund Morris archives at Dickinson State"
+        }
+      ]
+    },
+    {
+      "url": "https://bismarcktribune.com/opinion/column/article_28820d74-4b19-4355-9297-de86e3ebc20d.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Joe Satrom: The Theodore Roosevelt Presidential Library and the Schafers"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clevelandbanner.com/news/local/cameron-fisher-treks-to-theodore-roosevelts-new-library/article_e4c1085b-30e7-5a5b-9a85-6f003f5cdf53.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Cameron Fisher treks to Theodore Roosevelt\u2019s new library"
         }
       ]
     },
@@ -1880,6 +1246,10 @@
         },
         {
           "page": "https://www.trlibrary.com/about/charitable-disclosure",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/about/community-giving",
           "text": ""
         },
         {
@@ -2087,6 +1457,10 @@
           "text": ""
         },
         {
+          "page": "https://www.trlibrary.com/bold-st-nicks",
+          "text": ""
+        },
+        {
           "page": "https://www.trlibrary.com/book-talk-blase",
           "text": ""
         },
@@ -2180,6 +1554,18 @@
         },
         {
           "page": "https://www.trlibrary.com/calendar/special-event/butchery-workshop",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-storytelling",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
           "text": ""
         },
         {
@@ -2543,6 +1929,10 @@
           "text": ""
         },
         {
+          "page": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+          "text": ""
+        },
+        {
           "page": "https://www.trlibrary.com/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement",
           "text": ""
         },
@@ -2780,6 +2170,10 @@
         },
         {
           "page": "https://www.trlibrary.com/podcast/good-citizen/sarabeth-berman-what-dies-when-local-news-does-crisis-nobodys-covering",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism",
           "text": ""
         },
         {
@@ -5105,7 +4499,7 @@
       ]
     },
     {
-      "url": "https://www.joplinglobe.com/news/wally-kennedy-new-theodore-roosevelt-presidential-library-merges-with-landscape/article_7f593040-0c89-43ec-85f3-76aeadf4cdb2.html",
+      "url": "https://www.kvrr.com/2024/08/14/gov-burgum-marks-a-significant-milestone-for-theodore-roosevelt-presidential-library/",
       "status": 429,
       "error": null,
       "internal": false,
@@ -5114,35 +4508,7 @@
       "sources": [
         {
           "page": "https://www.trlibrary.com/press/clips",
-          "text": "Wally Kennedy: New Theodore Roosevelt Presidential Library merges with landscape"
-        }
-      ]
-    },
-    {
-      "url": "https://www.kvrr.com/2026/06/21/america250-president-trump-to-visit-medora-for-theodore-roosevelt-presidential-library-dedication/",
-      "status": 429,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "America250: President Trump to visit Medora for Theodore Roosevelt Presidential Library dedication"
-        }
-      ]
-    },
-    {
-      "url": "https://www.kvrr.com/2026/06/30/bill-makes-presidential-library-official-home-for-theodore-roosevelt-artifacts-authorizes-funding/",
-      "status": 429,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "Bill makes presidential library official home for Theodore Roosevelt artifacts; authorizes funding"
+          "text": "Gov. Burgum marks a significant milestone for Theodore Roosevelt Presidential Library"
         }
       ]
     },
@@ -5171,6 +4537,20 @@
         {
           "page": "https://www.trlibrary.com/teach-tr",
           "text": "11th/12th grade"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pipestonestar.com/articles/history-with-a-side-of-inspiration/",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "History with a side of inspiration"
         }
       ]
     },
@@ -5223,7 +4603,25 @@
       ]
     },
     {
-      "url": "https://apnews.com/article/north-dakota-theodore-roosevelt-library-916ead880d144dc48bb7af782cc46b23",
+      "url": "https://apnews.com/article/theodore-roosevelt-presidential-library-north-dakota-badlands-c417b491790613193a159c015d2e01f9",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/about/press/quotes",
+          "text": "Read in Associated Press"
+        },
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Theodore Roosevelt library takes 'calculated risk' with remote North Dakota site"
+        }
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/trump-theodore-roosevelt-presidential-library-north-dakota-784bce4c9389b086a8a70a04d06b9939",
       "status": 403,
       "error": null,
       "internal": false,
@@ -5232,7 +4630,21 @@
       "sources": [
         {
           "page": "https://www.trlibrary.com/press/clips",
-          "text": "Theodore Roosevelt presidential library taking shape in North Dakota Badlands"
+          "text": "Trump visits newly built Theodore Roosevelt Presidential Library in North Dakota's Badlands"
+        }
+      ]
+    },
+    {
+      "url": "https://arizonahistoricalsociety.org/research/library-archives/",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/research/archives",
+          "text": "ARIZONA HISTORICAL SOCIETY"
         }
       ]
     },
@@ -5247,34 +4659,6 @@
         {
           "page": "https://www.trlibrary.com/tr/people/alice-longworth/washington-power-broker",
           "text": "Biographical Directory of the U.S. Congress, \"LONGWORTH, Nicholas\""
-        }
-      ]
-    },
-    {
-      "url": "https://blogs.loc.gov/headlinesandheroes/2020/06/theodore-roosevelt-a-president-of-firsts/",
-      "status": 429,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Site refuses automated checks (homepage returned 429)",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/tr-importance",
-          "text": "dive in a submarine"
-        }
-      ]
-    },
-    {
-      "url": "https://blogs.loc.gov/manuscripts/2026/06/the-light-has-gone-out-of-my-life-theodore-roosevelts-1884-pocket-diary-in-full-color/",
-      "status": 429,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Site refuses automated checks (homepage returned 429)",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/visit/exhibits/diary",
-          "text": "\u201cThe Light Has Gone Out of My Life\u201d: Theodore Roosevelt\u2019s 1884 Pocket Diary in Full Color"
         }
       ]
     },
@@ -5312,11 +4696,11 @@
     },
     {
       "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1908-04-26/ed-1/seq-1/",
-      "status": 429,
+      "status": 403,
       "error": null,
       "internal": false,
-      "final_url": "https://www.loc.gov/chroniclingamerica/lccn/sn85066387/1908-04-26/ed-1/seq-1/",
-      "blocked": "Site refuses automated checks (homepage returned 429)",
+      "final_url": "https://www.loc.gov/resource/sn85066387/1908-04-26/ed-1/?sp=1",
+      "blocked": "Cloudflare bot protection",
       "sources": [
         {
           "page": "https://www.trlibrary.com/tr/new-york-politics/timeline",
@@ -5333,24 +4717,6 @@
         {
           "page": "https://www.trlibrary.com/tr/timeline",
           "text": "The San Francisco call, April 26, 1908."
-        }
-      ]
-    },
-    {
-      "url": "https://guides.loc.gov/chronicling-america-alice-roosevelt-longworth",
-      "status": 429,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Site refuses automated checks (homepage returned 429)",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/alice-longworth/complex-legacy",
-          "text": "Chronicling America guide: Alice Roosevelt Longworth, Library of Congress"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/people/alice-longworth/in-her-words",
-          "text": "Chronicling America guide: Alice Roosevelt Longworth, Library of Congress"
         }
       ]
     },
@@ -5425,6 +4791,20 @@
         {
           "page": "https://www.trlibrary.com/research/archives",
           "text": "NATIONAL MUSEUM OF NATURAL HISTORY"
+        }
+      ]
+    },
+    {
+      "url": "https://news.artnet.com/art-world/theodore-roosevelt-abraham-lincoln-portrait-library-2765935",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Lost Lincoln Portrait From Teddy Roosevelt's Office Reemerges After a Century"
         }
       ]
     },
@@ -5653,6 +5033,34 @@
       ]
     },
     {
+      "url": "https://www.detroitnews.com/story/opinion/2024/01/17/zito-t-r-s-presidential-library-comes-to-life-in-north-dakota/72251603007/",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "T.R.'s Presidential Library comes to life in North Dakota (Salena Zito)"
+        }
+      ]
+    },
+    {
+      "url": "https://www.farmprogress.com/commentary/teddy-roosevelt-s-conservation-contributions-",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Teddy Roosevelt's conservation contributions"
+        }
+      ]
+    },
+    {
       "url": "https://www.fastcompany.com/91336366/why-the-theodore-roosevelt-presidential-library-is-unlike-anything-youve-seen",
       "status": 403,
       "error": null,
@@ -5723,6 +5131,20 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "AI-Powered Theodore Roosevelt Is Ready To Answer Your Questions"
+        }
+      ]
+    },
+    {
+      "url": "https://www.forconstructionpros.com/concrete/article/22909629/lowcarbon-concrete-success-the-theodore-roosevelt-presidential-library",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "A Win for Low-Carbon Concrete"
         }
       ]
     },
@@ -6853,6 +6275,20 @@
       ]
     },
     {
+      "url": "https://www.ndtourism.com/all-cities/ellendale",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/visit/teddy-trail",
+          "text": "Ellendale"
+        }
+      ]
+    },
+    {
       "url": "https://www.ndtourism.com/all-cities/valley-city",
       "status": 403,
       "error": null,
@@ -6947,20 +6383,6 @@
         {
           "page": "https://www.trlibrary.com/visit/teddy-trail",
           "text": "Theodore Roosevelt National Park on NDTourism.com"
-        }
-      ]
-    },
-    {
-      "url": "https://www.newsfromthestates.com/article/5-north-dakota-stories-watch-2026",
-      "status": 403,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "5 North Dakota stories to watch in 2026"
         }
       ]
     },
@@ -7551,6 +6973,38 @@
       ]
     },
     {
+      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/diary",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/new-york-politics/double-tragedy",
+          "text": "diary entry"
+        },
+        {
+          "page": "https://www.trlibrary.com/tr/people/bill-sewall",
+          "text": "Roosevelt's Diaries"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/photograph",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/candido-rondon",
+          "text": "Photographs from the TR Collection"
+        }
+      ]
+    },
+    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/complex-legacy",
       "status": 404,
       "error": null,
@@ -7599,7 +7053,7 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/native-americans",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/badlands",
       "status": 404,
       "error": null,
       "internal": false,
@@ -7607,13 +7061,13 @@
       "blocked": "Cloudflare bot protection",
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/complex-legacy/native-americans",
-          "text": "Roosevelt's Indian Policy"
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "The Badlands"
         }
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/nature-and-conservation",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/medora",
       "status": 404,
       "error": null,
       "internal": false,
@@ -7621,8 +7075,22 @@
       "blocked": "Cloudflare bot protection",
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
-          "text": "Roosevelt's Love of Nature"
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "Medora, North Dakota"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/personal-life/elkhorn-ranch",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "Elkhorn Ranch"
         }
       ]
     },
@@ -7667,6 +7135,20 @@
       ]
     },
     {
+      "url": "https://www.theodorerooseveltcenter.org/subject/progressive-party",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/william-howard-taft",
+          "text": "The Progressive Party and 1912 Election"
+        }
+      ]
+    },
+    {
       "url": "https://www.theodorerooseveltcenter.org/subject/progressivism",
       "status": 404,
       "error": null,
@@ -7699,6 +7181,66 @@
         {
           "page": "https://www.trlibrary.com/tr/complex-legacy/race/",
           "text": "Race and Ethnicity in the Roosevelt Era"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/friends-and-associates/william-howard-taft",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/friends-and-associates/william-howard-taft",
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/william-howard-taft",
+          "text": "William Howard Taft Encyclopedia Entry"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/roosevelt-sons-world-war-i",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/roosevelt-sons-world-war-i",
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/quentin",
+          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
+        },
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/world-war-i",
+          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/south-american-journey",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/south-american-journey",
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/river-of-doubt",
+          "text": "South American Journey Encyclopedia Entry"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/timelines/roosevelt-badlands",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/marquis-de-mores",
+          "text": "Roosevelt in the Badlands Timeline"
         }
       ]
     },
@@ -10005,7 +9547,7 @@
     },
     {
       "word": "railcars",
-      "suggestion": "railcards",
+      "suggestion": "railcard",
       "count": 1,
       "pages": [
         {
@@ -10379,7 +9921,7 @@
     },
     {
       "word": "uncreate",
-      "suggestion": "uncreated",
+      "suggestion": "uncrate",
       "count": 1,
       "pages": [
         {
@@ -12733,6 +12275,17 @@
       ]
     },
     {
+      "word": "convincible",
+      "suggestion": null,
+      "count": 1,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+          "title": "Abby Phillip on Jesse Jackson, Getting to Authentic Answers, and Why Action is Better Than Perfection | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
       "word": "corruptionists",
       "suggestion": null,
       "count": 1,
@@ -14236,6 +13789,28 @@
         {
           "url": "https://www.trlibrary.com/podcast/good-citizen/doris-kearns-goodwin-presidential-stories-trpl-and-enduring-lessons-theodore",
           "title": "Doris Kearns Goodwin: Presidential Stories, the TRPL, and the Enduring Lessons of Theodore Roosevelt | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
+      "word": "underanalyzed",
+      "suggestion": null,
+      "count": 1,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+          "title": "Abby Phillip on Jesse Jackson, Getting to Authentic Answers, and Why Action is Better Than Perfection | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
+      "word": "undercovered",
+      "suggestion": null,
+      "count": 1,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+          "title": "Abby Phillip on Jesse Jackson, Getting to Authentic Answers, and Why Action is Better Than Perfection | Theodore Roosevelt Presidential Library"
         }
       ]
     },
