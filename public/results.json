@@ -1,17 +1,31 @@
 {
-  "generated_at": "2026-12-07 04:25 UTC",
+  "generated_at": "2026-12-14 04:49 UTC",
   "root_domain": "trlibrary.com",
   "summary": {
-    "pages_crawled": 1285,
-    "links_checked": 4181,
-    "broken_links": 41,
-    "warning_links": 42,
+    "pages_crawled": 1290,
+    "links_checked": 11545,
+    "broken_links": 45,
+    "warning_links": 47,
     "blocked_links": 182,
-    "blocked_sites": 51,
+    "blocked_sites": 52,
     "spelling_likely_typos": 216,
-    "spelling_unknown_words": 278
+    "spelling_unknown_words": 277
   },
   "broken_links": [
+    {
+      "url": "http://trlibrary.com/donate",
+      "status": null,
+      "error": "SSLError: HTTPSConnectionPool(host='trlibrary.com', port=443): Max retries exceeded with url: /donate (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
+      "internal": true,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/benefactor-society-qas",
+          "text": "trlibrary.com/donate"
+        }
+      ]
+    },
     {
       "url": "https://www.trlibrary.com/about/trustees/edward-okeefe",
       "status": 404,
@@ -125,20 +139,6 @@
       ]
     },
     {
-      "url": "https://www.kvrr.com/2026/06/21/america250-president-trump-to-visit-medora-for-theodore-roosevelt-presidential-library-dedication/",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "America250: President Trump to visit Medora for Theodore Roosevelt Presidential Library dedication"
-        }
-      ]
-    },
-    {
       "url": "https://www.kvrr.com/2026/06/30/bill-makes-presidential-library-official-home-for-theodore-roosevelt-artifacts-authorizes-funding/",
       "status": 404,
       "error": null,
@@ -163,6 +163,20 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "Trump And Burgum To Visit North Dakota To Open Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/2023%20ELA%20Content%20Standards-final.pdf",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/teach-tr",
+          "text": "11th/12th grade"
         }
       ]
     },
@@ -393,6 +407,20 @@
       ]
     },
     {
+      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/photograph",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/people/candido-rondon",
+          "text": "Photographs from the TR Collection"
+        }
+      ]
+    },
+    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/americas/panama",
       "status": 404,
       "error": null,
@@ -467,6 +495,34 @@
       ]
     },
     {
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/badlands",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "The Badlands"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/medora",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "Medora, North Dakota"
+        }
+      ]
+    },
+    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/native-americans",
       "status": 404,
       "error": null,
@@ -481,20 +537,6 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/nature-and-conservation",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": null,
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
-          "text": "Roosevelt's Love of Nature"
-        }
-      ]
-    },
-    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/people/harvey-wiley",
       "status": 404,
       "error": null,
@@ -505,6 +547,20 @@
         {
           "page": "https://www.trlibrary.com/tr/presidency/food-and-drug",
           "text": "Dr. Harvey Wiley Encyclopedia Entry"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/personal-life/elkhorn-ranch",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
+          "text": "Elkhorn Ranch"
         }
       ]
     },
@@ -551,24 +607,20 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/subject/white-house",
+      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/roosevelt-sons-world-war-i",
       "status": 404,
       "error": null,
       "internal": false,
-      "final_url": null,
+      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/roosevelt-sons-world-war-i",
       "blocked": null,
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/pets",
-          "text": "The Roosevelt White House"
+          "page": "https://www.trlibrary.com/tr/people/quentin",
+          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
         },
         {
-          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/pets.html",
-          "text": "The Roosevelt White House"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/white-house-gang",
-          "text": "The Roosevelt White House"
+          "page": "https://www.trlibrary.com/tr/post-presidency/world-war-i",
+          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
         }
       ]
     },
@@ -806,6 +858,20 @@
       "sources": [
         {
           "page": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
+          "text": "Book Now"
+        }
+      ]
+    },
+    {
+      "url": "https://access.trlibrary.com/orders/613/calendar?cart=true&eventId=6b19b8be278032e1dd34476b",
+      "status": 403,
+      "error": null,
+      "internal": true,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/calendar/specialty-tour/decision-time-tour",
           "text": "Book Now"
         }
       ]
@@ -1149,6 +1215,20 @@
       ]
     },
     {
+      "url": "https://bismarcktribune.com/news/state-regional/article_6004f165-f0c4-4748-9d3f-5c0c21912cde.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Garden symbolizes work that remains to build relationship between tribes, Roosevelt Library"
+        }
+      ]
+    },
+    {
       "url": "https://bismarcktribune.com/news/state-regional/construction-begins-on-theodore-roosevelt-presidential-library-at-medora/article_9293d65a-1c15-11ee-abdf-fbeb3dd1f4f6.html",
       "status": 429,
       "error": null,
@@ -1159,6 +1239,34 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "Construction begins on Theodore Roosevelt Presidential Library at Medora"
+        }
+      ]
+    },
+    {
+      "url": "https://bismarcktribune.com/news/state-regional/government-politics/article_7d95115d-39f1-452d-951a-f5cbeb273ff7.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Nature Conservancy transfers Roosevelt\u2019s Maltese Cross brand to library"
+        }
+      ]
+    },
+    {
+      "url": "https://bismarcktribune.com/news/state-regional/government-politics/article_8b2fb83a-f716-4da1-b65e-fa2b8760e3ab.html",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Armstrong, officials lay out plans for Theodore Roosevelt Presidential Library opening"
         }
       ]
     },
@@ -1212,10 +1320,6 @@
       "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftrlibrary&is_from_rle",
       "blocked": null,
       "sources": [
-        {
-          "page": "http://trlibrary.com/donate",
-          "text": ""
-        },
         {
           "page": "http://www.trlibrary.com",
           "text": ""
@@ -1629,6 +1733,10 @@
           "text": ""
         },
         {
+          "page": "https://www.trlibrary.com/calendar/specialty-tour/decision-time-tour",
+          "text": ""
+        },
+        {
           "page": "https://www.trlibrary.com/calendar/specialty-tour/member-behind-arena-tour",
           "text": ""
         },
@@ -1782,6 +1890,10 @@
         },
         {
           "page": "https://www.trlibrary.com/newsletter",
+          "text": ""
+        },
+        {
+          "page": "https://www.trlibrary.com/next-250",
           "text": ""
         },
         {
@@ -4513,6 +4625,20 @@
       ]
     },
     {
+      "url": "https://www.kvrr.com/2026/06/21/america250-president-trump-to-visit-medora-for-theodore-roosevelt-presidential-library-dedication/",
+      "status": 429,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": null,
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "America250: President Trump to visit Medora for Theodore Roosevelt Presidential Library dedication"
+        }
+      ]
+    },
+    {
       "url": "https://www.kvrr.com/news/local/happy-hooligans-to-fly-mq-9-reaper-during-theodore-roosevelt-presidential-library-opening-ceremony/article_2d2969e4-3892-4266-bcee-4395d5a18e13.html",
       "status": 429,
       "error": null,
@@ -4527,16 +4653,16 @@
       ]
     },
     {
-      "url": "https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/2023%20ELA%20Content%20Standards-final.pdf",
-      "status": 403,
+      "url": "https://www.ncnewsonline.com/news/lifestyles/travel-column-a-new-star-brightens-the-north-dakota-badlands/article_84022292-a6ba-4153-bb7e-a832b92234e8.html",
+      "status": 429,
       "error": null,
       "internal": false,
       "final_url": null,
       "blocked": null,
       "sources": [
         {
-          "page": "https://www.trlibrary.com/teach-tr",
-          "text": "11th/12th grade"
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Travel column: A new star brightens the North Dakota Badlands"
         }
       ]
     },
@@ -4603,6 +4729,20 @@
       ]
     },
     {
+      "url": "https://apnews.com/article/theodore-roosevelt-national-park-loop-b9fb578f5074ce96887f5a3afc405ee7",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Reconstructed road opens grand views at Theodore Roosevelt National Park"
+        }
+      ]
+    },
+    {
       "url": "https://apnews.com/article/theodore-roosevelt-presidential-library-north-dakota-badlands-c417b491790613193a159c015d2e01f9",
       "status": 403,
       "error": null,
@@ -4617,34 +4757,6 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "Theodore Roosevelt library takes 'calculated risk' with remote North Dakota site"
-        }
-      ]
-    },
-    {
-      "url": "https://apnews.com/article/trump-theodore-roosevelt-presidential-library-north-dakota-784bce4c9389b086a8a70a04d06b9939",
-      "status": 403,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "Trump visits newly built Theodore Roosevelt Presidential Library in North Dakota's Badlands"
-        }
-      ]
-    },
-    {
-      "url": "https://arizonahistoricalsociety.org/research/library-archives/",
-      "status": 403,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/research/archives",
-          "text": "ARIZONA HISTORICAL SOCIETY"
         }
       ]
     },
@@ -4749,6 +4861,48 @@
         {
           "page": "https://www.trlibrary.com/tr/people/alice-longworth/washington-power-broker",
           "text": "Alice Roosevelt Longworth Papers, Manuscript Division, Library of Congress (finding aid)"
+        }
+      ]
+    },
+    {
+      "url": "https://histsd.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cae869f13-8169-4b09-b67b-918c64aaaff0",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/tr-mount-rushmore",
+          "text": "Borglum and Jesse Tucker during Mount Rushmore Construction, Keystone SD, Pennington County. South Dakota State Historic"
+        }
+      ]
+    },
+    {
+      "url": "https://histsd.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cf2b65b2d-4e5c-4c29-a6e7-d4edefab61af",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/tr-mount-rushmore",
+          "text": "Masks of Four Presidents, Rapid City SD, Pennington County. South Dakota State Historical Society."
+        }
+      ]
+    },
+    {
+      "url": "https://histsd.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cf39fe8d2-6e18-4e7f-b62a-c269543db1dd",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/tr-mount-rushmore",
+          "text": "American Bald Eagle at the Mount Rushmore National Monument, Keystone SD, Pennington County. South Dakota State Historic"
         }
       ]
     },
@@ -4959,6 +5113,20 @@
         {
           "page": "https://www.trlibrary.com/press/clips",
           "text": "Sn\u00f8hetta\u2019s Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
+      "url": "https://www.axios.com/2026/04/16/bank-of-america-theodore-roosevelt-library-gift",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "Bank of America's $5M gift to new Teddy Roosevelt library"
         }
       ]
     },
@@ -6387,6 +6555,20 @@
       ]
     },
     {
+      "url": "https://www.newsfromthestates.com/article/5-north-dakota-stories-watch-2026",
+      "status": 403,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/press/clips",
+          "text": "5 North Dakota stories to watch in 2026"
+        }
+      ]
+    },
+    {
       "url": "https://www.newspapers.com/article/chicago-tribune-trplromanceofmylife/149272533/",
       "status": 403,
       "error": null,
@@ -6991,20 +7173,6 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/digital-library/resource-type/photograph",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/candido-rondon",
-          "text": "Photographs from the TR Collection"
-        }
-      ]
-    },
-    {
       "url": "https://www.theodorerooseveltcenter.org/encyclopedia/complex-legacy",
       "status": 404,
       "error": null,
@@ -7053,7 +7221,7 @@
       ]
     },
     {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/badlands",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/nature-and-conservation",
       "status": 404,
       "error": null,
       "internal": false,
@@ -7061,36 +7229,8 @@
       "blocked": "Cloudflare bot protection",
       "sources": [
         {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "The Badlands"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/locations/medora",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "Medora, North Dakota"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/personal-life/elkhorn-ranch",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/final-visit-medora",
-          "text": "Elkhorn Ranch"
+          "page": "https://www.trlibrary.com/tr/homes-and-places/pine-knot",
+          "text": "Roosevelt's Love of Nature"
         }
       ]
     },
@@ -7185,6 +7325,28 @@
       ]
     },
     {
+      "url": "https://www.theodorerooseveltcenter.org/subject/white-house",
+      "status": 404,
+      "error": null,
+      "internal": false,
+      "final_url": null,
+      "blocked": "Cloudflare bot protection",
+      "sources": [
+        {
+          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/pets",
+          "text": "The Roosevelt White House"
+        },
+        {
+          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/pets.html",
+          "text": "The Roosevelt White House"
+        },
+        {
+          "page": "https://www.trlibrary.com/tr/presidency/white-house-family/white-house-gang",
+          "text": "The Roosevelt White House"
+        }
+      ]
+    },
+    {
       "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/friends-and-associates/william-howard-taft",
       "status": 404,
       "error": null,
@@ -7195,24 +7357,6 @@
         {
           "page": "https://www.trlibrary.com/tr/people/william-howard-taft",
           "text": "William Howard Taft Encyclopedia Entry"
-        }
-      ]
-    },
-    {
-      "url": "https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/roosevelt-sons-world-war-i",
-      "status": 404,
-      "error": null,
-      "internal": false,
-      "final_url": "https://www.theodorerooseveltcenter.org/encyclopedia/roosevelt-sons-world-war-i",
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/tr/people/quentin",
-          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
-        },
-        {
-          "page": "https://www.trlibrary.com/tr/post-presidency/world-war-i",
-          "text": "Roosevelt's Sons in World War I Encyclopedia Entry"
         }
       ]
     },
@@ -7255,24 +7399,6 @@
         {
           "page": "https://www.trlibrary.com/tr/people/leonard-wood",
           "text": "Life of Theodore Roosevelt Timeline"
-        }
-      ]
-    },
-    {
-      "url": "https://www.travelandleisure.com/theodore-roosevelt-presidential-library-12007819",
-      "status": 403,
-      "error": null,
-      "internal": false,
-      "final_url": null,
-      "blocked": "Cloudflare bot protection",
-      "sources": [
-        {
-          "page": "https://www.trlibrary.com/about/press/quotes",
-          "text": "Read in Travel + Leisure"
-        },
-        {
-          "page": "https://www.trlibrary.com/press/clips",
-          "text": "A New Museum in the North Dakota Badlands Brings Theodore Roosevelt's Life (and Love of Nature) to Life"
         }
       ]
     },
@@ -7348,6 +7474,33 @@
       ]
     },
     {
+      "word": "trailhead",
+      "suggestion": "railhead",
+      "count": 9,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/visit/biking",
+          "title": "Mountain Biking | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/itineraries/dinosaurs",
+          "title": "Deep Time: A Dinosaur and Fossil Trip for Families | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/lodging",
+          "title": "Medora Hotels, Cabins and Campgrounds | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/national-park/elkhorn-ranch",
+          "title": "Elkhorn Ranch: Directions, Road Conditions and What to See | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/national-park/geology",
+          "title": "Badlands Geology | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
       "word": "d\u00e9cor",
       "suggestion": "decor",
       "count": 8,
@@ -7398,33 +7551,6 @@
         {
           "url": "https://www.trlibrary.com/tr/early-life/ten-facts",
           "title": "Ten Facts About Theodore Roosevelt\u2019s Early Life | Theodore Roosevelt Presidential Library"
-        }
-      ]
-    },
-    {
-      "word": "trailhead",
-      "suggestion": "railhead",
-      "count": 8,
-      "pages": [
-        {
-          "url": "https://www.trlibrary.com/visit/biking",
-          "title": "Mountain Biking | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/itineraries/dinosaurs",
-          "title": "Deep Time: A Dinosaur and Fossil Trip for Families | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/lodging",
-          "title": "Medora Hotels, Cabins and Campgrounds | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/national-park/elkhorn-ranch",
-          "title": "Elkhorn Ranch: Directions, Road Conditions and What to See | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/national-park/geology",
-          "title": "Badlands Geology | Theodore Roosevelt Presidential Library"
         }
       ]
     },
@@ -7977,7 +8103,7 @@
     },
     {
       "word": "birdlife",
-      "suggestion": "birdlike",
+      "suggestion": "birdlime",
       "count": 2,
       "pages": [
         {
@@ -8777,7 +8903,7 @@
     },
     {
       "word": "educa",
-      "suggestion": "educe",
+      "suggestion": "educt",
       "count": 1,
       "pages": [
         {
@@ -9547,7 +9673,7 @@
     },
     {
       "word": "railcars",
-      "suggestion": "railcard",
+      "suggestion": "railcards",
       "count": 1,
       "pages": [
         {
@@ -9921,7 +10047,7 @@
     },
     {
       "word": "uncreate",
-      "suggestion": "uncrate",
+      "suggestion": "uncreated",
       "count": 1,
       "pages": [
         {
@@ -9976,7 +10102,7 @@
     },
     {
       "word": "urbanites",
-      "suggestion": "urbanizes",
+      "suggestion": "urbanite",
       "count": 1,
       "pages": [
         {
@@ -10858,33 +10984,6 @@
       ]
     },
     {
-      "word": "giftcard",
-      "suggestion": null,
-      "count": 5,
-      "pages": [
-        {
-          "url": "http://trlibrary.com/donate",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/donate",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/support",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/support-trpl",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/shopping",
-          "title": "Shopping | Theodore Roosevelt Presidential Library"
-        }
-      ]
-    },
-    {
       "word": "reframing",
       "suggestion": null,
       "count": 5,
@@ -10908,33 +11007,6 @@
         {
           "url": "https://www.trlibrary.com/tr/conservation/quotes.html",
           "title": "Conservation in Roosevelt's Own Words | Theodore Roosevelt Presidential Library"
-        }
-      ]
-    },
-    {
-      "word": "reimagined",
-      "suggestion": null,
-      "count": 5,
-      "pages": [
-        {
-          "url": "http://trlibrary.com/donate",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/donate",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/support",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/support-trpl",
-          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
-        },
-        {
-          "url": "https://www.trlibrary.com/visit/exhibits/main",
-          "title": "Permanent Exhibition | Theodore Roosevelt Presidential Library"
         }
       ]
     },
@@ -11027,6 +11099,29 @@
       ]
     },
     {
+      "word": "giftcard",
+      "suggestion": null,
+      "count": 4,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/donate",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/support",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/support-trpl",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/shopping",
+          "title": "Shopping | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
       "word": "incels",
       "suggestion": null,
       "count": 4,
@@ -11102,6 +11197,29 @@
         {
           "url": "https://www.trlibrary.com/podcast/good-citizen/ruth-whippman",
           "title": "Ruth Whippman | Theodore Roosevelt Presidential Library"
+        }
+      ]
+    },
+    {
+      "word": "reimagined",
+      "suggestion": null,
+      "count": 4,
+      "pages": [
+        {
+          "url": "https://www.trlibrary.com/donate",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/support",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/support-trpl",
+          "title": "Support TRPL | Theodore Roosevelt Presidential Library"
+        },
+        {
+          "url": "https://www.trlibrary.com/visit/exhibits/main",
+          "title": "Permanent Exhibition | Theodore Roosevelt Presidential Library"
         }
       ]
     },
@@ -13437,17 +13555,6 @@
         {
           "url": "https://www.trlibrary.com/podcast/good-citizen/amy-bowers-cordalis",
           "title": "Amy Bowers Cordalis | Theodore Roosevelt Presidential Library"
-        }
-      ]
-    },
-    {
-      "word": "rivermen",
-      "suggestion": null,
-      "count": 1,
-      "pages": [
-        {
-          "url": "https://www.trlibrary.com/tr/badlands/boat-thieves",
-          "title": "The Adventure of the Three Boat Thieves: Justice on the Little Missouri | Theodore Roosevelt Presidential Library"
         }
       ]
     },
